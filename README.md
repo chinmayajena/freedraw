@@ -1,4 +1,4 @@
-# Quick Draw - AI Drawing Recognition Game
+# FreeDraw - AI Drawing Recognition Game
 
 A fun drawing game where you draw prompts and AI tries to recognize them in real-time! Built with Next.js, Tailwind CSS, and OpenAI GPT-4 Vision. Features real-time voice feedback and a non-blocking timer system.
 
@@ -26,7 +26,7 @@ A fun drawing game where you draw prompts and AI tries to recognize them in real
 1. Clone the repository:
 ```bash
 git clone <your-repo-url>
-cd quickdraw
+cd freedraw
 ```
 
 2. Install dependencies:
